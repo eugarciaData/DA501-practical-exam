@@ -1,3 +1,3 @@
-SELECT COUNT() AS missing_year
+SELECT COUNT(*) AS missing_year
 FROM public.products
 WHERE year_added IS NULL;
